@@ -4,9 +4,9 @@
   "type": "module",
   "engines": { "node": ">=20" },
   "scripts": {
-    "dev": "nev dev",
-    "check": "nev check",
-    "build": "nev build --target vercel",
+    "dev": "node node_modules/@adityadevid/nevjs/bin/nev.js dev",
+    "check": "node node_modules/@adityadevid/nevjs/bin/nev.js check",
+    "build": "node node_modules/@adityadevid/nevjs/bin/nev.js build --target vercel",
     "deploy": "npm run build && npx vercel deploy --prebuilt --prod"
   },
   "dependencies": {
