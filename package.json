@@ -1,0 +1,16 @@
+{
+  "name": "todo-nev",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "nev dev",
+    "check": "nev check",
+    "build": "nev build --target vercel",
+    "deploy": "npm run build && npx vercel deploy --prebuilt --prod"
+  },
+  "dependencies": {
+    "@adityadevid/nevf": "latest",
+    "@adityadevid/nevjs": "latest"
+  }
+}
