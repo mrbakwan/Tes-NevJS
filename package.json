@@ -1,16 +1,11 @@
 {
-  "name": "todo-nev",
+  "name": "web-nev",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=20" },
-  "scripts": {
-    "dev": "node node_modules/@adityadevid/nevjs/bin/nev.js dev",
-    "check": "node node_modules/@adityadevid/nevjs/bin/nev.js check",
-    "build": "node node_modules/@adityadevid/nevjs/bin/nev.js build --target vercel",
-    "deploy": "npm run build && npx vercel deploy --prebuilt --prod"
-  },
+  "scripts": { "dev": "nev dev", "start": "nev start" },
   "dependencies": {
-    "@adityadevid/nevf": "latest",
-    "@adityadevid/nevjs": "latest"
-  }
+    "@adityadevid/nevf": "^0.5.1",
+    "@adityadevid/nevjs": "^0.7.1"
+  },
+  "engines": { "node": ">=20" }
 }
